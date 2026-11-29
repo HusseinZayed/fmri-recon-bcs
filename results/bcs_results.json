@@ -1,0 +1,1123 @@
+{
+  "plan_sha256": "29c2ee978c21740a2d9edd64d7ac638f313480c2640d2ed61a26695375aa8424",
+  "subset_size": 300,
+  "seeds": 2,
+  "metrics": {
+    "PixCorr": {
+      "condition_means": {
+        "brain": 0.3155683971568942,
+        "brain_1rep": 0.2959656371662277,
+        "label_permutation": 0.01949958991380814,
+        "null_uncond": 0.0757209291086959,
+        "oracle": 0.6994510554522276,
+        "train_mean": -0.03032053275509194
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.29606880724308593,
+          "ci95": [
+            0.2684935537419134,
+            0.3229686317539826
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.23984746804819831,
+          "ci95": [
+            0.20388713508686732,
+            0.275440189408313
+          ]
+        },
+        "train_mean": {
+          "delta": 0.34588892991198616,
+          "ci95": [
+            0.315474086803452,
+            0.37566101132331464
+          ]
+        }
+      },
+      "bcs_min": 0.23984746804819831,
+      "bcs_min_ci95": [
+        0.20388713508686732,
+        0.275440189408313
+      ],
+      "argmin_baseline": "null_uncond",
+      "label_association_test": {
+        "T_observed": 0.3155683971568942,
+        "T_null_mean": 0.020448037092344943,
+        "T_null_95th": 0.039382933709536404,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.6994510554522276,
+        "mean_b": 0.3155683971568942,
+        "difference": 0.3838826582953334,
+        "ci95": [
+          0.3601949968218493,
+          0.408598399101058
+        ],
+        "share_images_positive": 0.9966666666666667
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.3155683971568942,
+        "mean_b": 0.2959656371662277,
+        "difference": 0.01960275999066653,
+        "ci95": [
+          0.005016876976299197,
+          0.03468298207121794
+        ],
+        "share_images_positive": 0.55
+      },
+      "two_way_identification_subset": {
+        "brain": 0.8343645484949832,
+        "brain_1rep": 0.8265161649944257,
+        "oracle": 0.9998829431438128,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.32473959616106,
+          "T_null_mean": 0.01966755351767614,
+          "T_null_95th": 0.029772815755387993,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.3753010320056674,
+          "T_null_mean": 0.028266143885439333,
+          "T_null_95th": 0.03926893706702757,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.863065065065065,
+          "structural_only": 0.8703913913913914,
+          "full_system": 0.8737997997997998
+        },
+        "means": {
+          "semantic_only": 0.32473959616106,
+          "structural_only": 0.46140301076631296,
+          "full_system": 0.3753010320056674
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.3753010320056674,
+          "mean_b": 0.32473959616106,
+          "difference": 0.05056143584460733,
+          "ci95": [
+            0.04833197363268391,
+            0.05279743510734989
+          ],
+          "share_images_positive": 0.944
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.3753010320056674,
+          "mean_b": 0.46140301076631296,
+          "difference": -0.08610197876064558,
+          "ci95": [
+            -0.09475612084813702,
+            -0.07739909737181869
+          ],
+          "share_images_positive": 0.232
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.3155683971568942,
+        "released_mean": 0.31202976174652575,
+        "difference": 0.0035386354103684424,
+        "ci95": [
+          -0.008355101489306738,
+          0.014995758893045892
+        ]
+      }
+    },
+    "SSIM": {
+      "condition_means": {
+        "brain": 0.37396368929495416,
+        "brain_1rep": 0.36737039047603803,
+        "label_permutation": 0.3013190181928696,
+        "null_uncond": 0.15373948731770118,
+        "oracle": 0.4416840264449517,
+        "train_mean": 0.48028711716334027
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.07264467110208458,
+          "ci95": [
+            0.06089235843121186,
+            0.08447151542433455
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.22022420197725295,
+          "ci95": [
+            0.20211434797104447,
+            0.23855795879041156
+          ]
+        },
+        "train_mean": {
+          "delta": -0.10632342786838611,
+          "ci95": [
+            -0.11461189864420643,
+            -0.09781708027732869
+          ]
+        }
+      },
+      "bcs_min": -0.10632342786838611,
+      "bcs_min_ci95": [
+        -0.11461189864420643,
+        -0.09781708027732869
+      ],
+      "argmin_baseline": "train_mean",
+      "label_association_test": {
+        "T_observed": 0.37396368929495416,
+        "T_null_mean": 0.3015694771160257,
+        "T_null_95th": 0.30533463901498664,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.4416840264449517,
+        "mean_b": 0.37396368929495416,
+        "difference": 0.06772033714999755,
+        "ci95": [
+          0.05956692676308254,
+          0.07590963403445979
+        ],
+        "share_images_positive": 0.8433333333333334
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.37396368929495416,
+        "mean_b": 0.36737039047603803,
+        "difference": 0.0065932988189160826,
+        "ci95": [
+          0.0007074313745833935,
+          0.012754765890228252
+        ],
+        "share_images_positive": 0.5366666666666666
+      },
+      "two_way_identification_subset": {
+        "brain": 0.6875752508361204,
+        "brain_1rep": 0.6774581939799331,
+        "oracle": 0.9265942028985508,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.3326295954622328,
+          "T_null_mean": 0.25648706280005573,
+          "T_null_95th": 0.2585398000214249,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.44542764364928006,
+          "T_null_mean": 0.3702925581538774,
+          "T_null_95th": 0.37228973206691446,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.7308298298298298,
+          "structural_only": 0.5874894894894894,
+          "full_system": 0.6738518518518518
+        },
+        "means": {
+          "semantic_only": 0.3326295954622328,
+          "structural_only": 0.545784158244729,
+          "full_system": 0.44542764364928006
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.44542764364928006,
+          "mean_b": 0.3326295954622328,
+          "difference": 0.11279804818704724,
+          "ci95": [
+            0.10966573342010379,
+            0.11594539412586018
+          ],
+          "share_images_positive": 0.998
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.44542764364928006,
+          "mean_b": 0.545784158244729,
+          "difference": -0.10035651459544898,
+          "ci95": [
+            -0.10341456601079553,
+            -0.0972543693959713
+          ],
+          "share_images_positive": 0.005
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.37396368929495416,
+        "released_mean": 0.3340145039682587,
+        "difference": 0.03994918532669544,
+        "ci95": [
+          0.03487031054993471,
+          0.045246542226212716
+        ]
+      }
+    },
+    "AlexNet2": {
+      "condition_means": {
+        "brain": 0.19911782438556352,
+        "brain_1rep": 0.1828326028957963,
+        "label_permutation": 0.07767757029415533,
+        "null_uncond": 0.11740849728075166,
+        "oracle": 0.4891502367208401,
+        "train_mean": 0.07714233719935389
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.12144025409140818,
+          "ci95": [
+            0.1142098742864209,
+            0.12878029500290575
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.08170932710481187,
+          "ci95": [
+            0.07238164018715422,
+            0.09112615286535583
+          ]
+        },
+        "train_mean": {
+          "delta": 0.12197548718620965,
+          "ci95": [
+            0.11519442594648172,
+            0.1287651075424565
+          ]
+        }
+      },
+      "bcs_min": 0.08170932710481187,
+      "bcs_min_ci95": [
+        0.07238164018715422,
+        0.09112615286535583
+      ],
+      "argmin_baseline": "null_uncond",
+      "label_association_test": {
+        "T_observed": 0.19911782438556352,
+        "T_null_mean": 0.07808831158415466,
+        "T_null_95th": 0.08084152804148229,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.4891502367208401,
+        "mean_b": 0.19911782438556352,
+        "difference": 0.2900324123352766,
+        "ci95": [
+          0.2794677655293296,
+          0.300702114927272
+        ],
+        "share_images_positive": 1.0
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.19911782438556352,
+        "mean_b": 0.1828326028957963,
+        "difference": 0.016285221489767233,
+        "ci95": [
+          0.0120058307480067,
+          0.02067922173036883
+        ],
+        "share_images_positive": 0.7
+      },
+      "two_way_identification_subset": {
+        "brain": 0.9782162764771462,
+        "brain_1rep": 0.9662430323299889,
+        "oracle": 1.0,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.20022750224918126,
+          "T_null_mean": 0.08065658943447129,
+          "T_null_95th": 0.08207605596845387,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.2059963192678988,
+          "T_null_mean": 0.08016128657402953,
+          "T_null_95th": 0.0816521921146632,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.9717777777777779,
+          "structural_only": 0.757113113113113,
+          "full_system": 0.9795765765765766
+        },
+        "means": {
+          "semantic_only": 0.20022750224918126,
+          "structural_only": 0.1344943685865437,
+          "full_system": 0.2059963192678988
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.2059963192678988,
+          "mean_b": 0.20022750224918126,
+          "difference": 0.005768817018717527,
+          "ci95": [
+            0.004107572433538736,
+            0.007417716144397855
+          ],
+          "share_images_positive": 0.604
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.2059963192678988,
+          "mean_b": 0.1344943685865437,
+          "difference": 0.07150195068135508,
+          "ci95": [
+            0.06757103259250799,
+            0.07542994890706177
+          ],
+          "share_images_positive": 0.872
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.19911782438556352,
+        "released_mean": 0.19806411355733872,
+        "difference": 0.001053710828224818,
+        "ci95": [
+          -0.0029263674914836884,
+          0.005103996071343621
+        ]
+      }
+    },
+    "AlexNet5": {
+      "condition_means": {
+        "brain": 0.25183803198859095,
+        "brain_1rep": 0.21731483327690512,
+        "label_permutation": 0.028625833179891404,
+        "null_uncond": 0.008204552135481814,
+        "oracle": 0.6088716188569864,
+        "train_mean": 0.0319775726864494
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.22321219880869966,
+          "ci95": [
+            0.21145096486405493,
+            0.23488811353062342
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.24363347985310915,
+          "ci95": [
+            0.23073491051670128,
+            0.2565747746001561
+          ]
+        },
+        "train_mean": {
+          "delta": 0.21986045930214157,
+          "ci95": [
+            0.20880820893639612,
+            0.2309041416740816
+          ]
+        }
+      },
+      "bcs_min": 0.21986045930214157,
+      "bcs_min_ci95": [
+        0.20876189852219318,
+        0.23080746711052885
+      ],
+      "argmin_baseline": "train_mean",
+      "label_association_test": {
+        "T_observed": 0.25183803198859095,
+        "T_null_mean": 0.029358284421397162,
+        "T_null_95th": 0.03315891935782565,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.6088716188569864,
+        "mean_b": 0.25183803198859095,
+        "difference": 0.3570335868683954,
+        "ci95": [
+          0.3454078775725017,
+          0.36839115343149753
+        ],
+        "share_images_positive": 1.0
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.25183803198859095,
+        "mean_b": 0.21731483327690512,
+        "difference": 0.03452319871168583,
+        "ci95": [
+          0.027423239810974335,
+          0.041907892325931846
+        ],
+        "share_images_positive": 0.7633333333333333
+      },
+      "two_way_identification_subset": {
+        "brain": 0.994308807134894,
+        "brain_1rep": 0.9835953177257524,
+        "oracle": 1.0,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.24699009991716595,
+          "T_null_mean": 0.028441961693472826,
+          "T_null_95th": 0.0304524227637633,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.24897742854617536,
+          "T_null_mean": 0.032888531514096465,
+          "T_null_95th": 0.03500300130930913,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.9943283283283283,
+          "structural_only": 0.6853153153153153,
+          "full_system": 0.9906416416416417
+        },
+        "means": {
+          "semantic_only": 0.24699009991716595,
+          "structural_only": 0.0624993893540086,
+          "full_system": 0.24897742854617536
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.24897742854617536,
+          "mean_b": 0.24699009991716595,
+          "difference": 0.0019873286290094257,
+          "ci95": [
+            -0.0005603149425238371,
+            0.004598889322229658
+          ],
+          "share_images_positive": 0.534
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.24897742854617536,
+          "mean_b": 0.0624993893540086,
+          "difference": 0.18647803919216677,
+          "ci95": [
+            0.18039487632747914,
+            0.192647825891944
+          ],
+          "share_images_positive": 0.988
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.25183803198859095,
+        "released_mean": 0.24656679604202508,
+        "difference": 0.0052712359465658665,
+        "ci95": [
+          -0.0006247258100969096,
+          0.010875696321483698
+        ]
+      }
+    },
+    "InceptionV3": {
+      "condition_means": {
+        "brain": 0.4211142487373824,
+        "brain_1rep": 0.3689155026667868,
+        "label_permutation": 0.03969257695585668,
+        "null_uncond": 0.009689837627035255,
+        "oracle": 0.7306450407207012,
+        "train_mean": 0.0048176713221861674
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.38142167178152575,
+          "ci95": [
+            0.3594415681666356,
+            0.40351155575953784
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.4114244111103471,
+          "ci95": [
+            0.38895008625161914,
+            0.43432601056446823
+          ]
+        },
+        "train_mean": {
+          "delta": 0.4162965774151962,
+          "ci95": [
+            0.39429197731285237,
+            0.4384138234181349
+          ]
+        }
+      },
+      "bcs_min": 0.38142167178152575,
+      "bcs_min_ci95": [
+        0.3594415681666356,
+        0.40351155575953784
+      ],
+      "argmin_baseline": "label_permutation",
+      "label_association_test": {
+        "T_observed": 0.4211142487373824,
+        "T_null_mean": 0.040967703573296696,
+        "T_null_95th": 0.04964249058359079,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.7306450407207012,
+        "mean_b": 0.4211142487373824,
+        "difference": 0.30953079198331884,
+        "ci95": [
+          0.28745042969445544,
+          0.33184976799669674
+        ],
+        "share_images_positive": 0.9666666666666667
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.4211142487373824,
+        "mean_b": 0.3689155026667868,
+        "difference": 0.05219874607059561,
+        "ci95": [
+          0.03612693966156318,
+          0.06810834898758913
+        ],
+        "share_images_positive": 0.62
+      },
+      "two_way_identification_subset": {
+        "brain": 0.9662820512820511,
+        "brain_1rep": 0.9389130434782609,
+        "oracle": 0.9997324414715718,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.41509626653045417,
+          "T_null_mean": 0.037765594370832996,
+          "T_null_95th": 0.042291920413670595,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.42904959854553454,
+          "T_null_mean": 0.0473329674931182,
+          "T_null_95th": 0.05201154432406475,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.9679909909909912,
+          "structural_only": 0.5355165165165165,
+          "full_system": 0.9612522522522522
+        },
+        "means": {
+          "semantic_only": 0.41509626653045417,
+          "structural_only": 0.01910187069294625,
+          "full_system": 0.42904959854553454
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.42904959854553454,
+          "mean_b": 0.41509626653045417,
+          "difference": 0.013953332015080377,
+          "ci95": [
+            0.0063718274596845734,
+            0.021527057029068236
+          ],
+          "share_images_positive": 0.551
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.42904959854553454,
+          "mean_b": 0.01910187069294625,
+          "difference": 0.40994772785258826,
+          "ci95": [
+            0.39694607496112294,
+            0.4227561782680845
+          ],
+          "share_images_positive": 0.989
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.4211142487373824,
+        "released_mean": 0.40963631733320655,
+        "difference": 0.011477931404175858,
+        "ci95": [
+          5.179115183030664e-06,
+          0.022824531969808347
+        ]
+      }
+    },
+    "CLIP": {
+      "condition_means": {
+        "brain": 0.7173337329427402,
+        "brain_1rep": 0.6940000396470228,
+        "label_permutation": 0.5443273973003977,
+        "null_uncond": 0.543206720650196,
+        "oracle": 0.8920758568247159,
+        "train_mean": 0.5386834643781185
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.17300633564234255,
+          "ci95": [
+            0.16391899417643527,
+            0.18241302657758213
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.17412701229254404,
+          "ci95": [
+            0.16399887866030136,
+            0.18450315727541844
+          ]
+        },
+        "train_mean": {
+          "delta": 0.1786502685646216,
+          "ci95": [
+            0.1689968765825033,
+            0.18841378224144378
+          ]
+        }
+      },
+      "bcs_min": 0.17300633564234255,
+      "bcs_min_ci95": [
+        0.1634015849183003,
+        0.18233901373815278
+      ],
+      "argmin_baseline": "label_permutation",
+      "label_association_test": {
+        "T_observed": 0.7173337329427402,
+        "T_null_mean": 0.54491071953133,
+        "T_null_95th": 0.5496763340855638,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.8920758568247159,
+        "mean_b": 0.7173337329427402,
+        "difference": 0.1747421238819758,
+        "ci95": [
+          0.16310419749965271,
+          0.18620692072312037
+        ],
+        "share_images_positive": 0.98
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.7173337329427402,
+        "mean_b": 0.6940000396470228,
+        "difference": 0.023333693295717238,
+        "ci95": [
+          0.016888737536966802,
+          0.02966056113441785
+        ],
+        "share_images_positive": 0.64
+      },
+      "two_way_identification_subset": {
+        "brain": 0.9400613154960981,
+        "brain_1rep": 0.9191973244147158,
+        "oracle": 0.9994871794871795,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.6998772393018007,
+          "T_null_mean": 0.517390552896623,
+          "T_null_95th": 0.5199621918499471,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.7015163579285145,
+          "T_null_mean": 0.5251355448292501,
+          "T_null_95th": 0.5278060940928757,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.9488588588588589,
+          "structural_only": 0.5872792792792793,
+          "full_system": 0.93291991991992
+        },
+        "means": {
+          "semantic_only": 0.6998772393018007,
+          "structural_only": 0.5241335019320249,
+          "full_system": 0.7015163579285145
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.7015163579285145,
+          "mean_b": 0.6998772393018007,
+          "difference": 0.0016391186267137527,
+          "ci95": [
+            -0.00250808027125895,
+            0.005822426607087252
+          ],
+          "share_images_positive": 0.523
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.7015163579285145,
+          "mean_b": 0.5241335019320249,
+          "difference": 0.17738285599648954,
+          "ci95": [
+            0.17011921674534677,
+            0.18460131187662482
+          ],
+          "share_images_positive": 0.931
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.7173337329427402,
+        "released_mean": 0.7046275618672371,
+        "difference": 0.012706171075503031,
+        "ci95": [
+          0.006787043092151483,
+          0.018241501500209173
+        ]
+      }
+    },
+    "EffNetB": {
+      "condition_means": {
+        "brain": 0.393388093309477,
+        "brain_1rep": 0.35047270053687196,
+        "label_permutation": 0.026876217008553346,
+        "null_uncond": 0.004879289222008083,
+        "oracle": 0.731906447460254,
+        "train_mean": 0.007300662475837119
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.3665118763009237,
+          "ci95": [
+            0.347870198617078,
+            0.3856155635111403
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.3885088040874689,
+          "ci95": [
+            0.3677457555238143,
+            0.4094132507735509
+          ]
+        },
+        "train_mean": {
+          "delta": 0.38608743083363983,
+          "ci95": [
+            0.3666333643034405,
+            0.4061023711283327
+          ]
+        }
+      },
+      "bcs_min": 0.3665118763009237,
+      "bcs_min_ci95": [
+        0.347870198617078,
+        0.3856155635111403
+      ],
+      "argmin_baseline": "label_permutation",
+      "label_association_test": {
+        "T_observed": 0.393388093309477,
+        "T_null_mean": 0.02809722651561131,
+        "T_null_95th": 0.03590636124137321,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.731906447460254,
+        "mean_b": 0.393388093309477,
+        "difference": 0.3385183541507771,
+        "ci95": [
+          0.3192692374244798,
+          0.3582058697082878
+        ],
+        "share_images_positive": 0.99
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.393388093309477,
+        "mean_b": 0.35047270053687196,
+        "difference": 0.042915392772605025,
+        "ci95": [
+          0.03068078268294145,
+          0.05520518515293951
+        ],
+        "share_images_positive": 0.6533333333333333
+      },
+      "two_way_identification_subset": {
+        "brain": 0.9800724637681159,
+        "brain_1rep": 0.9638963210702343,
+        "oracle": 0.9999609810479376,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.38934735031612216,
+          "T_null_mean": 0.02452542684728774,
+          "T_null_95th": 0.028614988477621315,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.391370718838858,
+          "T_null_mean": 0.029469551040971733,
+          "T_null_95th": 0.03354591589341931,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.9769419419419418,
+          "structural_only": 0.5592102102102102,
+          "full_system": 0.9702692692692693
+        },
+        "means": {
+          "semantic_only": 0.38934735031612216,
+          "structural_only": 0.01569377325156529,
+          "full_system": 0.391370718838858
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.391370718838858,
+          "mean_b": 0.38934735031612216,
+          "difference": 0.0020233685227358366,
+          "ci95": [
+            -0.004169170877634133,
+            0.0081674204764713
+          ],
+          "share_images_positive": 0.516
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.391370718838858,
+          "mean_b": 0.01569377325156529,
+          "difference": 0.3756769455872927,
+          "ci95": [
+            0.36366427916393784,
+            0.3877213397450505
+          ],
+          "share_images_positive": 0.987
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.393388093309477,
+        "released_mean": 0.39001004438847303,
+        "difference": 0.003378048921003938,
+        "ci95": [
+          -0.006225700474887465,
+          0.012745372297319894
+        ]
+      }
+    },
+    "SwAV": {
+      "condition_means": {
+        "brain": 0.6540541270871957,
+        "brain_1rep": 0.6237135461469492,
+        "label_permutation": 0.3606859773117737,
+        "null_uncond": 0.2716758850713571,
+        "oracle": 0.8333021849393845,
+        "train_mean": 0.4009191609174013
+      },
+      "delta": {
+        "label_permutation": {
+          "delta": 0.2933681497754221,
+          "ci95": [
+            0.28303800147885483,
+            0.30402228326885866
+          ]
+        },
+        "null_uncond": {
+          "delta": 0.38237824201583864,
+          "ci95": [
+            0.37040595820049443,
+            0.39457612023626765
+          ]
+        },
+        "train_mean": {
+          "delta": 0.2531349661697944,
+          "ci95": [
+            0.24070929147178927,
+            0.26612039535927273
+          ]
+        }
+      },
+      "bcs_min": 0.2531349661697944,
+      "bcs_min_ci95": [
+        0.24070929147178927,
+        0.26612039535927273
+      ],
+      "argmin_baseline": "train_mean",
+      "label_association_test": {
+        "T_observed": 0.6540541270871957,
+        "T_null_mean": 0.3616788517893193,
+        "T_null_95th": 0.3686904046107084,
+        "p_one_sided": 9.999000099990002e-05,
+        "permutations": 10000,
+        "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+      },
+      "oracle_minus_brain": {
+        "contrast": "oracle - brain",
+        "images": 300,
+        "mean_a": 0.8333021849393845,
+        "mean_b": 0.6540541270871957,
+        "difference": 0.17924805785218875,
+        "ci95": [
+          0.1676973208437363,
+          0.19071651915088295
+        ],
+        "share_images_positive": 0.98
+      },
+      "repeats_3_minus_1": {
+        "contrast": "brain - brain_1rep",
+        "images": 300,
+        "mean_a": 0.6540541270871957,
+        "mean_b": 0.6237135461469492,
+        "difference": 0.03034058094024658,
+        "ci95": [
+          0.022784500423818826,
+          0.037991105874379476
+        ],
+        "share_images_positive": 0.67
+      },
+      "two_way_identification_subset": {
+        "brain": 0.9800947603121515,
+        "brain_1rep": 0.9634057971014494,
+        "oracle": 0.999988851727982,
+        "prior_only_chance": 0.5
+      },
+      "full_test_set": {
+        "images": 1000,
+        "label_association_test_semantic_only": {
+          "T_observed": 0.6671292845606804,
+          "T_null_mean": 0.3701654350816399,
+          "T_null_95th": 0.3738307738371193,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "label_association_test_full_system": {
+          "T_observed": 0.6613276704847812,
+          "T_null_mean": 0.3593028070072234,
+          "T_null_95th": 0.3631282335244119,
+          "p_one_sided": 9.999000099990002e-05,
+          "permutations": 10000,
+          "note": "Valid only under declared within-subject exchangeability; fixed points allowed."
+        },
+        "two_way_identification": {
+          "semantic_only": 0.982013013013013,
+          "structural_only": 0.5287737737737738,
+          "full_system": 0.9786296296296297
+        },
+        "means": {
+          "semantic_only": 0.6671292845606804,
+          "structural_only": 0.32622372405231,
+          "full_system": 0.6613276704847812
+        },
+        "pathway_full_minus_semantic_only": {
+          "contrast": "full_system - semantic_only",
+          "images": 1000,
+          "mean_a": 0.6613276704847812,
+          "mean_b": 0.6671292845606804,
+          "difference": -0.005801614075899124,
+          "ci95": [
+            -0.00954741540402174,
+            -0.0020975293397903464
+          ],
+          "share_images_positive": 0.446
+        },
+        "pathway_full_minus_structural_only": {
+          "contrast": "full_system - structural_only",
+          "images": 1000,
+          "mean_a": 0.6613276704847812,
+          "mean_b": 0.32622372405231,
+          "difference": 0.33510394643247127,
+          "ci95": [
+            0.32753641721829774,
+            0.34247729650735853
+          ],
+          "share_images_positive": 0.999
+        }
+      },
+      "regenerated_vs_released": {
+        "regenerated_mean": 0.6540541270871957,
+        "released_mean": 0.6630333892504374,
+        "difference": -0.008979262163241705,
+        "ci95": [
+          -0.01506347388525804,
+          -0.002681138695528111
+        ]
+      }
+    }
+  },
+  "deviations": [
+    "null_uncond seed 1 output was a saturated constant image in fp16 and fp32 sampling; the null baseline uses seed 0 only (seed-1 scores replaced by seed-0 scores, equivalent to using seed 0 alone)",
+    "training-only mean decoded latent computed from the first 9,432 training trials (session order) rather than all training trials; no test trials used"
+  ]
+}
